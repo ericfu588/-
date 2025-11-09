@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>杏翔週報系統</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom scrollbar for a better look */
+      ::-webkit-scrollbar {
+          width: 8px;
+          height: 8px;
+      }
+      ::-webkit-scrollbar-thumb {
+          background-color: #94a3b8; /* slate-400 */
+          border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+          background-color: #64748b; /* slate-500 */
+      }
+      ::-webkit-scrollbar-track {
+          background-color: #f1f5f9; /* slate-100 */
+      }
+
+      /* Custom form styles for consistency */
+      .form-input, .form-textarea, .form-select {
+        @apply mt-1 block w-full px-3 py-2 bg-white text-slate-900 border border-slate-300 rounded-md shadow-sm placeholder-slate-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500;
+      }
+      .form-checkbox {
+        @apply h-4 w-4 text-blue-600 focus:ring-blue-500 border-slate-300 rounded;
+      }
+
+      /* Override browser autofill styles which cause black background */
+      input:-webkit-autofill,
+      input:-webkit-autofill:hover, 
+      input:-webkit-autofill:focus, 
+      input:-webkit-autofill:active {
+          /* The box-shadow trick is used to "paint" over the browser's autofill background. */
+          -webkit-box-shadow: 0 0 0 30px white inset !important;
+          /* Force the text color to be dark. */
+          -webkit-text-fill-color: #0f172a !important; /* slate-900 */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@heroicons/react/": "https://aistudiocdn.com/@heroicons/react@^2.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.5",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.5.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

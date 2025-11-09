@@ -1,0 +1,5 @@
+{
+  "name": "杏翔週報系統",
+  "description": "A web-based application for managing and viewing weekly work reports. It includes features for personal report maintenance, a general query for viewing multiple users' reports, and account management with role-based permissions.",
+  "requestFramePermissions": []
+}
